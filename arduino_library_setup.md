@@ -32,10 +32,10 @@ Based on: SparkFun_Arduino_Library_HowTo `33f5720`, doxygen-awesome-css `v2.4.2`
 | Area | Before | After | Notes |
 |---|---|---|---|
 | repo | ~ | ~ | Working branch `library-setup` from main. No `develop` (by choice); local `development` is stale (deleted on origin) |
-| license | ~ | ✓ | SPDX line added to the 5 examples |
+| license | ~ | ✓ | LICENSE.md replaced with plain MIT (was SparkFun dual CC BY-SA hardware + MIT code; GitHub detected NOASSERTION); SPDX line added to the 5 examples |
 | skeleton | ~ | ✓ | maintainer URL, `includes=` added. arduino-lint (update): 0 errors; LS004/LP015 expected, LP010/LS008 accepted (name is indexed) |
 | readme | ~ | ✓ | Leftover template comment removed (splash first); Products table filled |
-| banner | ~ | ~ | 1200 x 600, spec is 1280 x 640 - manual |
+| banner | ~ | ✓ | 1200 x 600 accepted by user (spec 1280 x 640) |
 | doxygen | ✗ | ✓ | Theme submodule added at v2.4.2 (was in .gitmodules but never committed - live docs unstyled); EXCLUDE added; brief/header updated; kGMParts documented |
 | workflows | ~ | ✓ | build-deploy: checkout@v4, `git describe --tags --always`. Compile workflow kept as test-compile-sketch.yml |
 | github | ~ | ✓ | About description = sentence; topics + environmental, dev-board. Social preview ✓ |
@@ -46,11 +46,11 @@ Legend: ✓ done · ~ differs · ✗ missing · ? unknown · – skipped
 
 Run 2026-12-03, after fixes:
 - repo: ✓ name · ~ no develop (user choice) · ✓ default main
-- license: ✓ LICENSE.md MIT · ✓ README section · ✓ SPDX 8/8
+- license: ✓ LICENSE.md MIT (plain, GitHub-detectable) · ✓ README section · ✓ SPDX 8/8
 - skeleton: ✓ library.properties keys/url/author/maintainer/includes/depends/category · ✓ keywords.txt · ✓ 5 examples · ✓ arduino-lint 0 errors
 - readme: ✓ splash first · ✓ title/sentence · ✓ badges · ✓ description · ✓ contents · ✓ documentation · ✓ products (9) · ✓ license · ✓ no leftover template text
-- banner: ✓ customized · ~ 1200 x 600 · ✓ README uses it
-- doxygen: ✓ config · ✓ submodule v2.4.2 · ✓ header/css/logo · ✓ docs/html ignored · ✓ 0 undocumented · ✓ local build (1 warning, see Open Items)
+- banner: ✓ customized · ✓ 1200 x 600 (accepted) · ✓ README uses it
+- doxygen: ✓ config · ✓ submodule v2.4.2 · ✓ header/css/logo · ✓ docs/html ignored · ✓ 0 undocumented · ✓ local build (0 warnings; MARKDOWN_ID_STYLE = GITHUB, doxygen-action v1.12)
 - workflows: ✓ build-deploy · ✓ trigger push main + manual · ✓ compile (test-compile-sketch.yml) · ✓ add-issue
 - github: ✓ Pages Actions + HTTPS · ✓ description · ✓ website · ✓ topics · ✓ public · ✓ release v1.0.0 · ✓ social preview (user)
 
@@ -66,17 +66,19 @@ Run 2026-12-03, after fixes:
 - GitHub About description + topics → applied 2026-12-03
 - GM-202B / GM-302B gas names → use the store names (Ethanol & smoke / Alcohol/ethanol) in README, library.properties, examples and source comments
 - Social preview → uploaded by user
+- Banner 1200 x 600 → fine as is
+- License → MIT (default); replaced the SparkFun dual hardware/code LICENSE.md with plain MIT, copyright 2026
+- README in-page anchor → MARKDOWN_ID_STYLE = GITHUB, doxygen-action bumped v1.9.5 → v1.12 (needs doxygen ≥ 1.10)
 
 ## Manual Checklist
 
-- [ ] Re-export the banner at 1280 x 640 (`docs/images/gh-banner-gm-x02b.png`)
+- [x] Banner size - 1200 x 600 accepted by user
 - [x] Upload the banner as the social preview (done by user 2026-12-03)
-- [ ] Merge `library-setup` into `main` so the docs workflow redeploys with the doxygen-awesome theme
+- [x] Merged into main and pushed 2026-12-03; docs redeployed with the theme
 - [ ] Optional: delete the stale local `development` branch (`git fetch --prune && git branch -d development`)
 
 ## Open Items
 
-- README in-page link `#using-several-of-the-same-sensor` doesn't resolve in Doxygen (works on GitHub)
 
 ## Run Log
 

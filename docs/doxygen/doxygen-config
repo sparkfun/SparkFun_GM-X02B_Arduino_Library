@@ -30,6 +30,7 @@ FILE_PATTERNS          = *.h *.cpp *.md
 RECURSIVE              = YES
 IMAGE_PATH             = docs/images
 USE_MDFILE_AS_MAINPAGE = README.md
+MARKDOWN_ID_STYLE      = GITHUB
 
 # HTML output
 GENERATE_HTML          = YES
