@@ -21,6 +21,8 @@
   SparkFun code, firmware, and software is released under the MIT License.
     Please see LICENSE.md for further details.
 
+  SPDX-License-Identifier: MIT
+
   Hardware Connections:
   IoT RedBoard --> GM-x02B Breakout
   QWIIC --> QWIIC

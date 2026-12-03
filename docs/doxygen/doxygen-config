@@ -3,7 +3,7 @@
 
 DOXYFILE_ENCODING      = UTF-8
 PROJECT_NAME           = "SparkFun GM-X02B Arduino Library"
-PROJECT_BRIEF          = "Arduino Library for the SparkFun Qwiic MEMS Gas Sensors (Winsen GM-x02B family)"
+PROJECT_BRIEF          = "An Arduino library for the SparkFun Qwiic MEMS gas sensor breakouts built on the Winsen GM-x02B sensor family"
 PROJECT_LOGO           = ./docs/images/sfe_flame.png
 OUTPUT_DIRECTORY       = ./docs
 CREATE_SUBDIRS         = NO
@@ -23,6 +23,8 @@ JAVADOC_AUTOBRIEF      = YES
 INPUT                  = src \
                          README.md \
                          docs
+EXCLUDE                = docs/doxygen \
+                         docs/html
 INPUT_ENCODING         = UTF-8
 FILE_PATTERNS          = *.h *.cpp *.md
 RECURSIVE              = YES

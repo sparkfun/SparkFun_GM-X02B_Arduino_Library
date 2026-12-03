@@ -1,10 +1,3 @@
-<!--
-  SPLASH IMAGE - REQUIRED, and the first element of the README.
-  Build it from one of the blank banner templates in the Arduino Library HowTo repo
-  (docs/images/gh-banner-simple-qw-ard.png), add the repo name on the left and a product
-  photo + board tile in the white area, save it here as docs/images/gh-banner-gm-x02b.png,
-  and upload the same image as the repo's Social preview under Settings > General.
--->
 ![SparkFun Qwiic MEMS Gas Sensors - GM-X02B](docs/images/gh-banner-gm-x02b.png "SparkFun Qwiic MEMS Gas Sensors - GM-X02B")
 
 # SparkFun Qwiic MEMS Gas Sensors - GM-X02B
@@ -272,15 +265,15 @@ else if (!mySensor.isInRange(ppm))
 
 | Product ID | Description |
 | -- | -- |
-| TODO | SparkFun Qwiic MEMS Nitrogen Dioxide Sensor - GM-102B |
-| TODO | SparkFun Qwiic MEMS Alcohol / Smoke Sensor - GM-202B |
-| TODO | SparkFun Qwiic MEMS Ethanol Sensor - GM-302B |
-| TODO | SparkFun Qwiic MEMS Combustible Gas Sensor - GM-402B |
-| TODO | SparkFun Qwiic MEMS VOC Sensor - GM-502B |
-| TODO | SparkFun Qwiic MEMS Breath Odor Sensor - GM-512B |
-| TODO | SparkFun Qwiic MEMS Hydrogen Sulfide Sensor - GM-602B |
-| TODO | SparkFun Qwiic MEMS Carbon Monoxide Sensor - GM-702B |
-| TODO | SparkFun Qwiic MEMS Ammonia Sensor - GM-802B |
+| [SEN-32064](https://www.sparkfun.com/sparkfun-nitrogen-dioxide-gas-sensor-gm-102b-qwiic.html) | SparkFun Nitrogen Dioxide Gas Sensor - GM-102B (Qwiic) |
+| [SEN-32065](https://www.sparkfun.com/sparkfun-ethanol-smoke-gas-sensor-gm-202b-qwiic.html) | SparkFun Ethanol & Smoke Gas Sensor - GM-202B (Qwiic) |
+| [SEN-32066](https://www.sparkfun.com/sparkfun-alcohol-ethanol-gas-sensor-gm-302b-qwiic.html) | SparkFun Alcohol/Ethanol Gas Sensor - GM-302B (Qwiic) |
+| [SEN-32067](https://www.sparkfun.com/sparkfun-combustible-gas-sensor-gm-402b-qwiic.html) | SparkFun Combustible Gas Sensor - GM-402B (Qwiic) |
+| [SEN-32068](https://www.sparkfun.com/sparkfun-voc-gas-sensor-gm-502b-qwiic.html) | SparkFun VOC Gas Sensor - GM-502B (Qwiic) |
+| [SEN-32069](https://www.sparkfun.com/sparkfun-bad-breath-gas-sensor-gm-512b-qwiic.html) | SparkFun Bad Breath Gas Sensor - GM-512B (Qwiic) |
+| [SEN-31734](https://www.sparkfun.com/sparkfun-hydrogen-sulfide-gas-sensor-gm-602b-qwiic.html) | SparkFun Hydrogen Sulfide Gas Sensor - GM-602B (Qwiic) |
+| [SEN-32070](https://www.sparkfun.com/sparkfun-carbon-monoxide-gas-sensor-gm-702b-qwiic.html) | SparkFun Carbon Monoxide Gas Sensor - GM-702B (Qwiic) |
+| [SEN-32071](https://www.sparkfun.com/sparkfun-ammonia-gas-sensor-gm-802b-qwiic.html) | SparkFun Ammonia Gas Sensor - GM-802B (Qwiic) |
 
 ## License Information
 

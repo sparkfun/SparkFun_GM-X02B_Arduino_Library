@@ -51,6 +51,7 @@
 //   3.3V     GND      0x59      GM-702B
 //   3.3V     3.3V     0x5A      GM-802B
 //
+/// @brief Per-part descriptor table, one row per GM-x02B variant in ::sfe_gmx02b_sensor_t order.
 static const sfe_gmx02b_part_t kGMParts[GM_PART_COUNT] = {
     // GM-102B - NO2. The family's only oxidizing-gas part: Rs RISES with concentration. The
     // datasheet states R0(air)/Rs(2 ppm NO2) <= 0.5, i.e. Rs >= 2 x R0, hence a rated response of
