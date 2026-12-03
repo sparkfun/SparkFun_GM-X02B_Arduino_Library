@@ -75,7 +75,7 @@ Run 2026-12-03, after fixes:
 - [x] Banner size - 1200 x 600 accepted by user
 - [x] Upload the banner as the social preview (done by user 2026-12-03)
 - [x] Merged into main and pushed 2026-12-03; docs redeployed with the theme
-- [ ] Optional: delete the stale local `development` branch (`git fetch --prune && git branch -d development`)
+- [x] Deleted stale local `development` and merged `library-setup` branches; pruned origin/development (2026-12-03)
 
 ## Open Items
 
