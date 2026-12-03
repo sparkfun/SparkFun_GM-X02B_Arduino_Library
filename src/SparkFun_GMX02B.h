@@ -175,7 +175,7 @@ class SfeGM102BArd : public SfeGMX02BArd
 
 /**
  * @class SfeGM202BArd
- * @brief Arduino I2C implementation for the SparkFun Qwiic GM-202B gas sensor breakout (alcohol and smoke).
+ * @brief Arduino I2C implementation for the SparkFun Qwiic GM-202B gas sensor breakout (ethanol and smoke).
  *
  * @details Convenience class, equivalent to SfeGMX02BArd constructed with ::GM_202B.
  * Factory I2C address 0x51.
@@ -193,7 +193,7 @@ class SfeGM202BArd : public SfeGMX02BArd
 
 /**
  * @class SfeGM302BArd
- * @brief Arduino I2C implementation for the SparkFun Qwiic GM-302B gas sensor breakout (ethanol vapor).
+ * @brief Arduino I2C implementation for the SparkFun Qwiic GM-302B gas sensor breakout (alcohol and ethanol vapor).
  *
  * @details Convenience class, equivalent to SfeGMX02BArd constructed with ::GM_302B.
  * Factory I2C address 0x52.

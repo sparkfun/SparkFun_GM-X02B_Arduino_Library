@@ -62,10 +62,10 @@ static const sfe_gmx02b_part_t kGMParts[GM_PART_COUNT] = {
     // gives 2 ppm; the manual value is used here.
     {0x50, true, 68100.0f, 10000.0f, 1000000.0f, 2.0f, 2.0f, 0.1f, 10.0f},
 
-    // GM-202B - alcohol (C2H5OH) and smoke.
+    // GM-202B - ethanol (C2H5OH) and smoke.
     {0x51, false, 4700.0f, 1000.0f, 30000.0f, 3.0f, 200.0f, 10.0f, 1000.0f},
 
-    // GM-302B - ethanol vapor.
+    // GM-302B - alcohol and ethanol vapor.
     // NOTE: the manual specifies sensitivity at 5000 ppm ethanol against a 1 to 500 ppm detection
     // range, which is self-inconsistent. 50 ppm is used here as the likely intent; verify against
     // the datasheet revision shipping with your parts before relying on it.

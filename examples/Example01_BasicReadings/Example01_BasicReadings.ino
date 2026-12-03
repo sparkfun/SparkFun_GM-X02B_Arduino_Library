@@ -7,8 +7,8 @@
   This library covers all nine Winsen GM-x02B variants.
 
       GM_102B   NO2                     0x50
-      GM_202B   Alcohol / smoke         0x51
-      GM_302B   Ethanol                 0x52
+      GM_202B   Ethanol & smoke         0x51
+      GM_302B   Alcohol/ethanol         0x52
       GM_402B   CH4 / propane           0x54
       GM_502B   VOC                     0x55
       GM_512B   Breath odor (H2S)       0x56
@@ -37,8 +37,8 @@
 
 // Uncomment the board you're using
 // SfeGM102BArd mySensor;   // GM-102B - nitrogen dioxide (NO2)
-// SfeGM202BArd mySensor;   // GM-202B - alcohol, smoke
-// SfeGM302BArd mySensor;   // GM-302B - ethanol
+// SfeGM202BArd mySensor;   // GM-202B - ethanol & smoke
+// SfeGM302BArd mySensor;   // GM-302B - alcohol/ethanol
 // SfeGM402BArd mySensor;   // GM-402B - methane, propane
 // SfeGM502BArd mySensor;   // GM-502B - VOCs
 // SfeGM512BArd mySensor;   // GM-512B - breath odor

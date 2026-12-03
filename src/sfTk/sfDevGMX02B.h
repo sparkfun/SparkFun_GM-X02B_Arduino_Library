@@ -62,8 +62,8 @@
 typedef enum sfe_gmx02b_sensor_t : uint8_t
 {
     GM_102B = 0, ///< GM-102B - nitrogen dioxide (NO2). Rs RISES with gas.
-    GM_202B,     ///< GM-202B - alcohol and smoke.
-    GM_302B,     ///< GM-302B - ethanol vapor.
+    GM_202B,     ///< GM-202B - ethanol and smoke.
+    GM_302B,     ///< GM-302B - alcohol and ethanol vapor.
     GM_402B,     ///< GM-402B - methane and propane (combustibles).
     GM_502B,     ///< GM-502B - VOCs (ethanol, formaldehyde, toluene).
     GM_512B,     ///< GM-512B - breath odor (H2S, ethanol, acetone).

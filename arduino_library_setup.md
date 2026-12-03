@@ -38,7 +38,7 @@ Based on: SparkFun_Arduino_Library_HowTo `33f5720`, doxygen-awesome-css `v2.4.2`
 | banner | ~ | ~ | 1200 x 600, spec is 1280 x 640 - manual |
 | doxygen | ✗ | ✓ | Theme submodule added at v2.4.2 (was in .gitmodules but never committed - live docs unstyled); EXCLUDE added; brief/header updated; kGMParts documented |
 | workflows | ~ | ✓ | build-deploy: checkout@v4, `git describe --tags --always`. Compile workflow kept as test-compile-sketch.yml |
-| github | ~ | ✓ | About description = sentence; topics + environmental, dev-board. Social preview ? |
+| github | ~ | ✓ | About description = sentence; topics + environmental, dev-board. Social preview ✓ |
 
 Legend: ✓ done · ~ differs · ✗ missing · ? unknown · – skipped
 
@@ -52,7 +52,7 @@ Run 2026-12-03, after fixes:
 - banner: ✓ customized · ~ 1200 x 600 · ✓ README uses it
 - doxygen: ✓ config · ✓ submodule v2.4.2 · ✓ header/css/logo · ✓ docs/html ignored · ✓ 0 undocumented · ✓ local build (1 warning, see Open Items)
 - workflows: ✓ build-deploy · ✓ trigger push main + manual · ✓ compile (test-compile-sketch.yml) · ✓ add-issue
-- github: ✓ Pages Actions + HTTPS · ✓ description · ✓ website · ✓ topics · ✓ public · ✓ release v1.0.0 · ? social preview
+- github: ✓ Pages Actions + HTTPS · ✓ description · ✓ website · ✓ topics · ✓ public · ✓ release v1.0.0 · ✓ social preview (user)
 
 ## Decisions
 
@@ -64,18 +64,19 @@ Run 2026-12-03, after fixes:
 - Compile workflow name → keep test-compile-sketch.yml
 - Extra topics → environmental, dev-board
 - GitHub About description + topics → applied 2026-12-03
+- GM-202B / GM-302B gas names → use the store names (Ethanol & smoke / Alcohol/ethanol) in README, library.properties, examples and source comments
+- Social preview → uploaded by user
 
 ## Manual Checklist
 
 - [ ] Re-export the banner at 1280 x 640 (`docs/images/gh-banner-gm-x02b.png`)
-- [ ] Upload the banner as the social preview (Settings → General → Social preview)
+- [x] Upload the banner as the social preview (done by user 2026-12-03)
 - [ ] Merge `library-setup` into `main` so the docs workflow redeploys with the doxygen-awesome theme
 - [ ] Optional: delete the stale local `development` branch (`git fetch --prune && git branch -d development`)
 
 ## Open Items
 
 - README in-page link `#using-several-of-the-same-sensor` doesn't resolve in Doxygen (works on GitHub)
-- README gas table names for GM-202B / GM-302B ("Alcohol, smoke" / "Ethanol") differ from the store names ("Ethanol & Smoke" / "Alcohol/Ethanol") - check which is right
 
 ## Run Log
 

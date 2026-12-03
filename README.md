@@ -20,8 +20,8 @@ All nine variants share one board design and one library. Pick your gas:
 | Board | Class | Target gas | Range | Default address |
 | -- | -- | -- | -- | -- |
 | **GM-102B** | `SfeGM102BArd` | Nitrogen dioxide (NO<sub>2</sub>) | 0.1 - 10 ppm | `0x50` |
-| **GM-202B** | `SfeGM202BArd` | Alcohol, smoke | 10 - 1000 ppm | `0x51` |
-| **GM-302B** | `SfeGM302BArd` | Ethanol | 1 - 500 ppm | `0x52` |
+| **GM-202B** | `SfeGM202BArd` | Ethanol & smoke | 10 - 1000 ppm | `0x51` |
+| **GM-302B** | `SfeGM302BArd` | Alcohol/ethanol | 1 - 500 ppm | `0x52` |
 | **GM-402B** | `SfeGM402BArd` | Methane, propane | 1 - 10000 ppm | `0x54` |
 | **GM-502B** | `SfeGM502BArd` | VOCs | 1 - 500 ppm | `0x55` |
 | **GM-512B** | `SfeGM512BArd` | Breath odor (H<sub>2</sub>S) | 0.5 - 50 ppm | `0x56` |
@@ -80,8 +80,8 @@ Declare which board you have by picking its class. There is one per variant, so 
 
 // Uncomment the board you're using
 // SfeGM102BArd mySensor;   // GM-102B - nitrogen dioxide (NO2)
-// SfeGM202BArd mySensor;   // GM-202B - alcohol, smoke
-// SfeGM302BArd mySensor;   // GM-302B - ethanol
+// SfeGM202BArd mySensor;   // GM-202B - ethanol & smoke
+// SfeGM302BArd mySensor;   // GM-302B - alcohol/ethanol
 // SfeGM402BArd mySensor;   // GM-402B - methane, propane
 // SfeGM502BArd mySensor;   // GM-502B - VOCs
 // SfeGM512BArd mySensor;   // GM-512B - breath odor

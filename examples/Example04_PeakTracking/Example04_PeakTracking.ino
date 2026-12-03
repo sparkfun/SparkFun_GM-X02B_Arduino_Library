@@ -32,8 +32,8 @@
 
 // Uncomment the board you're using
 // SfeGM102BArd mySensor;   // GM-102B - nitrogen dioxide (NO2)
-// SfeGM202BArd mySensor;   // GM-202B - alcohol, smoke
-// SfeGM302BArd mySensor;   // GM-302B - ethanol
+// SfeGM202BArd mySensor;   // GM-202B - ethanol & smoke
+// SfeGM302BArd mySensor;   // GM-302B - alcohol/ethanol
 // SfeGM402BArd mySensor;   // GM-402B - methane, propane
 // SfeGM502BArd mySensor;   // GM-502B - VOCs
 // SfeGM512BArd mySensor;   // GM-512B - breath odor
